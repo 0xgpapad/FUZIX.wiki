@@ -1,5 +1,5 @@
-# On idle we spin checking for the terminals. Gives us more responsiveness
-# for the polled ports
+On idle we spin checking for the terminals. Gives us more responsiveness
+for the polled ports
 
 
 * We don't want an idle poll and IRQ driven tty poll at the same moment */
